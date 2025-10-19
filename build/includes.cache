@@ -1,0 +1,605 @@
+[
+  {
+    "added_include_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32"
+  },
+  {
+    "added_include_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32"
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "ESP32Servo.h"
+  },
+  {
+    "added_include_path": "C:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src"
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": "BluetoothSerial.h"
+  },
+  {
+    "added_include_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src"
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Robot.ino.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\ArcadeDrive.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\ArcadeDrive.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\ArcadeDrive.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\ArcadeDrive.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Motor.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Motor.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Motor.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\sketch\\Motor.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src\\ESP32PWM.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\ESP32Servo\\ESP32PWM.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\ESP32Servo\\ESP32PWM.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src\\ESP32PWM.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src\\ESP32Servo.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\ESP32Servo\\ESP32Servo.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\ESP32Servo\\ESP32Servo.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src\\ESP32Servo.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTAddress.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTAddress.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTAddress.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTAddress.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTAdvertisedDeviceSet.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTAdvertisedDeviceSet.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTAdvertisedDeviceSet.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTAdvertisedDeviceSet.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTScanResultsSet.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTScanResultsSet.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BTScanResultsSet.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BTScanResultsSet.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  },
+  {
+    "compile": {
+      "source_path": "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BluetoothSerial.cpp",
+      "object_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BluetoothSerial.cpp.o",
+      "depfile_path": "C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build\\libraries\\BluetoothSerial\\BluetoothSerial.cpp.d"
+    },
+    "compile_task": {
+      "args": [
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp-x32\\2507/bin/xtensa-esp32-elf-g++",
+        "-c",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/cpp_flags",
+        "-w",
+        "-Os",
+        "-Werror=return-type",
+        "-w",
+        "-x",
+        "c++",
+        "-E",
+        "-CC",
+        "-DF_CPU=240000000L",
+        "-DARDUINO=10607",
+        "-DARDUINO_ESP32_DEV",
+        "-DARDUINO_ARCH_ESP32",
+        "-DARDUINO_BOARD=\"ESP32_DEV\"",
+        "-DARDUINO_VARIANT=\"esp32\"",
+        "-DARDUINO_PARTITION_default",
+        "-DARDUINO_HOST_OS=\"windows\"",
+        "-DARDUINO_FQBN=\"esp32:esp32:esp32:JTAGAdapter=default,PSRAM=disabled,PartitionScheme=default,CPUFreq=240,FlashMode=qio,FlashFreq=80,FlashSize=4M,UploadSpeed=921600,LoopCore=1,EventsCore=1,DebugLevel=none,EraseFlash=none,ZigbeeMode=default\"",
+        "-DESP32=ESP32",
+        "-DCORE_DEBUG_LEVEL=0",
+        "-DARDUINO_RUNNING_CORE=1",
+        "-DARDUINO_EVENT_RUNNING_CORE=1",
+        "-DARDUINO_USB_CDC_ON_BOOT=0",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/defines",
+        "-IC:\\Users\\radme\\Documents\\arduinoCode\\Robot",
+        "-iprefix",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/include/",
+        "@C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/flags/includes",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\tools\\esp32-arduino-libs\\idf-release_v5.5-07e9bf49-v1\\esp32/qio_qspi/include",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\cores\\esp32",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\variants\\esp32",
+        "-IC:\\Users\\radme\\Documents\\Arduino\\libraries\\ESP32Servo\\src",
+        "-IC:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/build_opt.h",
+        "@C:\\Users\\radme\\Documents\\arduinoCode\\Robot\\build/file_opts",
+        "C:\\Users\\radme\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\3.3.2\\libraries\\BluetoothSerial\\src\\BluetoothSerial.cpp",
+        "-o",
+        "nul"
+      ]
+    }
+  },
+  {
+    "missing_include_h": ""
+  }
+]
